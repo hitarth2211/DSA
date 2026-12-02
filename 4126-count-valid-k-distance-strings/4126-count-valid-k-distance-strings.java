@@ -3,7 +3,7 @@ class Solution {
     private long exp(int x, int n) {
         if(n <= 0) return 1;
 
-        long p = exp(x, n / 2);
+        long p = exp(x, n >> 1);
         long res = p * p % mod;  
         if((n & 1) == 1) {
             res = (res * x) % mod;
