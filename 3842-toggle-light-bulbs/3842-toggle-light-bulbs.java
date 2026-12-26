@@ -3,7 +3,7 @@ class Solution {
         int[] status = new int[101];
         List<Integer> res = new ArrayList<>();
         int n = bulbs.size();
-        Arrays.fill(status, -1);
+        // Arrays.fill(status, -1);
 
         for(int i = 0; i < n; i++) {
             int idx = bulbs.get(i);
